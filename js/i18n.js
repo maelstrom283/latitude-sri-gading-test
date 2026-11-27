@@ -9,7 +9,7 @@ zh: {
   "Overview":"项目简介","Factories":"工厂类型","3D viewer":"3D 模型","Masterplan":"发展蓝图","Specifications":"规格配置","Enquire":"咨询","Menu":"菜单","Location":"地理位置",
   "Close menu":"关闭菜单","Sections":"栏目","Language":"语言",
   /* hero */
-  "Greatness meets Latitude.":"宏图大展，\n就在 Latitude。",
+  "Greatness meets Latitude.":"大志，\n自有天地。",
   "Freehold factories in Sri Gading, Batu Pahat.":"峇株巴辖斯里加丁 · 永久地契工厂",
   "Freehold":"永久地契","Every lot":"每个地段","Floor loading":"地板承重","Power per unit":"每单位供电","Land, from":"土地面积起",
   "Phase 1. Four detached and four semi-detached factories.":"第一期推出四间独立式及四间半独立式工厂。",
@@ -110,7 +110,7 @@ ms: {
   "Overview":"Gambaran Projek","Factories":"Jenis Kilang","3D viewer":"Model 3D","Masterplan":"Pelan Induk","Specifications":"Spesifikasi","Enquire":"Hubungi Kami","Menu":"Menu","Location":"Lokasi",
   "Close menu":"Tutup menu","Sections":"Bahagian","Language":"Bahasa",
   /* hero */
-  "Greatness meets Latitude.":"Kejayaan besar bermula di Latitude.",
+  "Greatness meets Latitude.":"Kejayaan besar,\nruang tanpa batas.",
   "Freehold factories in Sri Gading, Batu Pahat.":"Kilang pegangan bebas di Sri Gading, Batu Pahat.",
   "Freehold":"Pegangan bebas","Every lot":"Semua lot","Floor loading":"Beban lantai","Power per unit":"Bekalan setiap unit","Land, from":"Keluasan tanah dari",
   "Phase 1. Four detached and four semi-detached factories.":"Fasa 1: empat kilang sesebuah dan empat kilang berkembar.",
