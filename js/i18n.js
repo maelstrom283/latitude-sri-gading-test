@@ -110,7 +110,7 @@ ms: {
   "Overview":"Gambaran Projek","Factories":"Jenis Kilang","3D viewer":"Model 3D","Masterplan":"Pelan Induk","Specifications":"Spesifikasi","Enquire":"Hubungi Kami","Menu":"Menu","Location":"Lokasi",
   "Close menu":"Tutup menu","Sections":"Bahagian","Language":"Bahasa",
   /* hero */
-  "Greatness meets Latitude.":"Kejayaan besar,\nruang tanpa batas.",
+  "Greatness meets Latitude.":"Cita-cita tinggi,\nberpadang luas.",
   "Freehold factories in Sri Gading, Batu Pahat.":"Kilang pegangan bebas di Sri Gading, Batu Pahat.",
   "Freehold":"Pegangan bebas","Every lot":"Semua lot","Floor loading":"Beban lantai","Power per unit":"Bekalan setiap unit","Land, from":"Keluasan tanah dari",
   "Phase 1. Four detached and four semi-detached factories.":"Fasa 1: empat kilang sesebuah dan empat kilang berkembar.",
