@@ -908,7 +908,7 @@ function fromGLB(scene,cfg){var root=new T.Group(),hold=new T.Group(),reg=[],sta
     var keys=cfg.keys(part,unit);
     o.traverse(function(m){if(!m.isMesh)return;var mt=m.material;mt.side=T.DoubleSide;
       if(!m.geometry.attributes.normal)mt.flatShading=true;
-      if(/Glass|Translucent/.test(mt.name)){mt.transparent=true;mt.opacity=.5;mt.depthWrite=false;if('transmission' in mt)mt.transmission=0;if(/Glass/.test(mt.name)){mt.color.setRGB(.03,.036,.042);mt.opacity=.62}}
+      if(/Glass/.test(mt.name)){mt.transparent=true;mt.opacity=.5;mt.depthWrite=false;if('transmission' in mt)mt.transmission=0;if(/Glass/.test(mt.name)){mt.color.setRGB(.03,.036,.042);mt.opacity=.62}}
       m.castShadow=!mt.transparent;m.receiveShadow=true;if(part!=='int'&&part!=='frame'&&!/Glass/.test(mt.name))m.add(new T.LineSegments(new T.EdgesGeometry(m.geometry,40),EDGE))});
     var bb=new T.Box3().setFromObject(o);all.union(bb);
     if(part==='shutterF'&&unit===cfg.shutterUnit){sh=o;sh.userData.top=bb.max.y}
@@ -1017,7 +1017,7 @@ function Stage(canvas,opts){var self=this,holder=canvas.parentNode;
       if(Math.abs(d1)+Math.abs(d2)+Math.abs(d3)*.01<.002&&(!goal.t||o.t.distanceTo(goal.t)<.02))goal=null}
     if(cur&&cur.tick(dt))dirty=true;
     if(anim&&!anim.done){var k=(now-anim.t0)/(reduce?1:6500);cur.setShutter(1-.94*ease((k-.05)/.35));truck.position.z=cur.wallZ+22-19*ease((k-.25)/.7);dirty=true;if(k>=1){anim.done=true;if(opts.onLorry)opts.onLorry()}}
-    if(dirty){place();ren.render(scene,cam);overlay();dirty=false}}
+    if(dirty){place();var nr=Math.max(1,o.r*.08);if(Math.abs(cam.near-nr)>.2){cam.near=nr;cam.updateProjectionMatrix()}ren.render(scene,cam);overlay();dirty=false}}
   if(opts.drag){var pd=null;
     canvas.addEventListener('pointerdown',function(e){pd={x:e.clientX,y:e.clientY};goal=null;canvas.setPointerCapture(e.pointerId)});
     canvas.addEventListener('pointermove',function(e){if(!pd)return;o.th-=(e.clientX-pd.x)*.006;o.ph=Math.max(.02,Math.min(1.5,o.ph-(e.clientY-pd.y)*.005));pd={x:e.clientX,y:e.clientY};dirty=true});
