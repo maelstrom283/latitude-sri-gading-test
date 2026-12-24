@@ -1,7 +1,7 @@
 // Site Coordinates & Constants
 const SITE_CENTER = [102.98978, 1.85592];
 
-// Site Perimeter Boundary Polygon (retention pond left out at the client's request)
+// Site Perimeter Boundary Polygon
 const siteBoundaryGeoJSON = {
   'type': 'Feature',
   'geometry': {
