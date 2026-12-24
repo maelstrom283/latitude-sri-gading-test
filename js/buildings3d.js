@@ -1,5 +1,5 @@
 // Park buildings on the Mapbox map (Three.js custom layer).
-// PARK_GLB (js/parkModel.js) is the building exteriors from SGIP3_FullPark.blend, gzip + base64, already
+// PARK_GLB (js/parkModel.js) is the building exteriors, gzip + base64, already
 // positioned in metres from SITE_CENTER (X east, Y up, Z south). On load everything is merged into one
 // mesh per colour, so the whole park draws in about 30 calls.
 (function (root) {
