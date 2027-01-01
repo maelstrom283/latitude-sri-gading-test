@@ -281,7 +281,7 @@ const plotsGeoJSON = {
         "type": "Polygon",
         "coordinates": [[[102.988822741, 1.853140975], [102.988468443, 1.853176667], [102.988555711, 1.853998915], [102.988904618, 1.853963766], [102.988822741, 1.853140975]]]
       },
-      "properties": { "lot": "03A", "type": "Type A - Detached", "sqft": "38,696 sq.ft.", "builtup": "19,608 sq.ft." }
+      "properties": { "lot": "03A", "type": "Type A - Detached", "sqft": "38,696 sq.ft.", "builtup": "19,966 sq.ft." }
     },
     {
       "type": "Feature",
@@ -289,7 +289,7 @@ const plotsGeoJSON = {
         "type": "Polygon",
         "coordinates": [[[102.989171647, 1.853105826], [102.988822741, 1.853140975], [102.988904618, 1.853963766], [102.989253524, 1.853928617], [102.989171647, 1.853105826]]]
       },
-      "properties": { "lot": "03", "type": "Type A - Detached", "sqft": "38,400 sq.ft.", "builtup": "19,608 sq.ft." }
+      "properties": { "lot": "03", "type": "Type A - Detached", "sqft": "38,400 sq.ft.", "builtup": "19,966 sq.ft." }
     },
     {
       "type": "Feature",
@@ -297,7 +297,7 @@ const plotsGeoJSON = {
         "type": "Polygon",
         "coordinates": [[[102.989520554, 1.853070677], [102.989171647, 1.853105826], [102.989253524, 1.853928617], [102.989602431, 1.853893468], [102.989520554, 1.853070677]]]
       },
-      "properties": { "lot": "02", "type": "Type A - Detached", "sqft": "38,400 sq.ft.", "builtup": "19,608 sq.ft." }
+      "properties": { "lot": "02", "type": "Type A - Detached", "sqft": "38,400 sq.ft.", "builtup": "19,966 sq.ft." }
     },
     {
       "type": "Feature",
@@ -305,7 +305,7 @@ const plotsGeoJSON = {
         "type": "Polygon",
         "coordinates": [[[102.989983312, 1.85385371], [102.989895199, 1.853032935], [102.989520554, 1.853070677], [102.989602431, 1.853893468], [102.989983312, 1.85385371]]]
       },
-      "properties": { "lot": "01", "type": "Type A - Detached", "sqft": "41,581 sq.ft.", "builtup": "19,608 sq.ft." }
+      "properties": { "lot": "01", "type": "Type A - Detached", "sqft": "41,581 sq.ft.", "builtup": "19,966 sq.ft." }
     }
   ]
 };
